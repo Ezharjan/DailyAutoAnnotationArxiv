@@ -2,10 +2,10 @@
 layout: papers
 title: Auto-Annotation Papers
 nav_order: 1
-last_updated: 2026.12.27
+last_updated: 2026.12.29
 ---
 
-## Updated on 2026.12.27
+## Updated on 2026.12.29
 > Usage instructions: [here](./README.md)
 
 ## Auto-Annotation & Annotation Automation
